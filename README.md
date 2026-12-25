@@ -6,7 +6,7 @@ per category tabulated below.
 ## Setup
 
 ```bash
-uv venv                  # create .venv (already done in this repo)
+uv venv
 uv pip install -r requirements.txt --python .venv/bin/python
 ```
 
@@ -14,8 +14,8 @@ Notebooks were generated from `src/*.py` (jupytext "percent" format) and
 executed headlessly:
 
 ```bash
-uv run --python .venv/bin/python -m jupytext --to notebook src/<name>.py -o notebooks/<n>.ipynb
-uv run --python .venv/bin/python -m jupyter nbconvert --to notebook --execute --inplace notebooks/<n>.ipynb
+.venv/bin/python -m jupytext --to notebook src/<name>.py -o notebooks/<n>.ipynb
+.venv/bin/python -m jupyter nbconvert --to notebook --execute --inplace notebooks/<n>.ipynb
 ```
 
 ## Datasets & Tasks
